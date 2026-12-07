@@ -3,6 +3,7 @@ catatan fork
 1. cari repo
 2. klik fork
 3. sync fork
+4. lihat hasilnya
 4. onsu ga jelas
 4. buka github
 
